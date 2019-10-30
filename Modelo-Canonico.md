@@ -6,6 +6,8 @@ Variables globales: se definen aquellas variables que deben ser transversales en
 
 Nombre de variables: se manejan en español y asociadas al nombre que se encuentra en el modelo , se sigue la notación de que la primera palabra sera en minúscula y la segunda empieza por mayúscula. Ejemplo : procesoAnterior, flujo, paso, etc.
 
+url o Endpoint : para el consumo de servicios se establece colocar la primera palabra en minúscula y la separación con guion bajo _ . Ejemplo: listar_campos,crear_flujo.
+
 ### Definición de Estructura
 La estructura esta definida por controladores principales donde estan los metodos correspondientes segun sea requerido por el modelo, estos controladores a su vez tienen un archivo de rutas. Los controladores se definen como : 
 
@@ -24,6 +26,9 @@ Dependiendo del abiente en el que se corra el servicio:
 http://localhost:3000/appolo/
 
 ##Lista de Servicios
+
+http://localhost:3000/appolo/crear_flujo (GET : información de categorías y flujo paso)
+http://localhost:3000/appolo/crear_categoria_flujo (POST : crea una nueva categoría)
 
 EX: 
 Creación de un Flujo 
