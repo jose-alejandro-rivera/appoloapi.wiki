@@ -69,6 +69,62 @@ Response :
 ```
 
 
+### Campo
+
+Tipo Servicios: GET
+
+EndPoint : /listaCampos
+
+Response : 
+```json
+{ 
+   "Procesos":[ 
+      { 
+         "Id_Proceso":1,
+         "NomProceso":"revision de tipo de cable",
+         "Descripcion":"verificacion del servicio contratado por el cliente",
+         "TipoServicio":"POST",
+         "Servicio":"localhot:300\/getService",
+         "Request":"",
+         "Activo":true,
+         "Fecha":"2019-10-29T17:07:00",
+         "Usuario":"login"
+      }
+   ]
+}
+```
+
+
+Tipo Servicios: POST
+
+EndPoint : /crearProceso
+
+Response : 
+```json
+
+      { 
+         "NomProceso":"revision de tipo de cable",
+         "Descripcion":"verificacion del servicio contratado por el cliente",
+         "TipoServicio":"POST",
+         "Servicio":"localhot:300\/getService",
+         "Request":"",
+         "Activo":true,
+         "Fecha":"2019-10-29T17:07:00",
+         "Usuario":"login"
+      }
+```
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
