@@ -51,7 +51,7 @@ http://localhost:3000/appolo/proceso/listar (GET: listado de proceso)
 
 Tipo Servicios: GET
 
-EndPoint : /listaProcesos
+EndPoint : http://localhost:3000/appolo/proceso/listar
 
 Response : 
 ```json
