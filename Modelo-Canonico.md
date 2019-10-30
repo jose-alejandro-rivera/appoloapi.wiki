@@ -78,16 +78,14 @@ EndPoint : /listaCampos
 Response : 
 ```json
 { 
-   "Procesos":[ 
+   "Campos":[ 
       { 
-         "Id_Proceso":1,
-         "NomProceso":"revision de tipo de cable",
-         "Descripcion":"verificacion del servicio contratado por el cliente",
-         "TipoServicio":"POST",
-         "Servicio":"localhot:300\/getService",
-         "Request":"",
-         "Activo":true,
-         "Fecha":"2019-10-29T17:07:00",
+         "Id_Campo":1,
+         "NomCampo":"Ciudad",
+         "Descripcion":"Lugar perteneciente a un pais",
+         "Tipo":"String",
+         "Longitud":60,
+         "Fecha":"2019-10-30T08:43:43.530",
          "Usuario":"login"
       }
    ]
@@ -97,19 +95,17 @@ Response :
 
 Tipo Servicios: POST
 
-EndPoint : /crearProceso
+EndPoint : /crearCampo
 
 Response : 
 ```json
-
-      { 
-         "NomProceso":"revision de tipo de cable",
-         "Descripcion":"verificacion del servicio contratado por el cliente",
-         "TipoServicio":"POST",
-         "Servicio":"localhot:300\/getService",
-         "Request":"",
-         "Activo":true,
-         "Fecha":"2019-10-29T17:07:00",
+       { 
+         "Id_Campo":1,
+         "NomCampo":"Ciudad",
+         "Descripcion":"Lugar perteneciente a un pais",
+         "Tipo":"String",
+         "Longitud":60,
+         "Fecha":"2019-10-30T08:43:43.530",
          "Usuario":"login"
       }
 ```
