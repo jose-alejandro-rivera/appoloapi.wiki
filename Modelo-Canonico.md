@@ -53,7 +53,7 @@ Tipo Servicios: POST
 
 EndPoint : /crearProceso
 
-Response : 
+Request : 
 ```json
 
       { 
@@ -97,7 +97,7 @@ Tipo Servicios: POST
 
 EndPoint : /crearCampo
 
-Response : 
+Request: 
 ```json
        { 
          "Id_Campo":1,
