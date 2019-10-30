@@ -100,7 +100,6 @@ EndPoint : /crearCampo
 Request: 
 ```json
        { 
-         "Id_Campo":1,
          "NomCampo":"Ciudad",
          "Descripcion":"Lugar perteneciente a un pais",
          "Tipo":"String",
@@ -110,7 +109,43 @@ Request:
       }
 ```
 
+### Cuestionario
 
+Tipo Servicios: GET
+
+EndPoint : /listaCuestionarios
+
+Response : 
+```json
+{ 
+   "Cuestionarios":[ 
+      { 
+         "Id_Cuestionario":1,
+         "NomCuestionario":"Formulario de Ingreso",
+         "Descripcion":"Es llenado en la instalacion de un nueo cliente",
+         "Activo":true,
+         "Fecha":"2019-10-30T08:53:00",
+         "Usuario":"login"
+      }
+   ]
+}
+```
+
+
+Tipo Servicios: POST
+
+EndPoint : /crearCuestionario
+
+Request: 
+```json
+       { 
+         "NomCuestionario":"Formulario de Ingreso",
+         "Descripcion":"Es llenado en la instalacion de un nueo cliente",
+         "Activo":true,
+         "Fecha":"2019-10-30T08:53:00",
+         "Usuario":"login"
+      }
+```
 
 
 
