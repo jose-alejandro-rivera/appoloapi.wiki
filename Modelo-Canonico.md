@@ -35,7 +35,9 @@ http://localhost:3000/appolo/categoria/flujo/listar (GET: listado de las categor
 http://localhost:3000/appolo/flujo/paso (GET: listado de flujos y pasos creados activo)
 http://localhost:3000/appolo/flujo/paso/crear (POST : crea una nueva flujo paso)
 http://localhost:3000/appolo/flujo/paso/listar (GET: listado de flujo paso)
-
+http://localhost:3000/appolo/paso (GET: listado de cuestionarios y procesos creados activo)
+http://localhost:3000/appolo/paso/crear (POST : crea un nuevo paso)
+http://localhost:3000/appolo/paso/listar (GET: listado de pasos)
 
 
 
