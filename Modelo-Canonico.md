@@ -6,7 +6,7 @@ Variables globales: se definen aquellas variables que deben ser transversales en
 
 Nombre de variables: se manejan en español y asociadas al nombre que se encuentra en el modelo , se sigue la notación de que la primera palabra sera en minúscula y la segunda empieza por mayúscula. Ejemplo : procesoAnterior, flujo, paso, etc.
 
-Url o Endpoint : para el consumo de servicios se establece colocar la primera palabra en minúscula y la separación con slash /, la primera palabra indicara la función y la segunda palabra la entidad a la que corresponde. Ejemplo: listar/campos,crear/flujo.
+Url o Endpoint : para el consumo de servicios se establece colocar la primera palabra en minúscula y la separación con slash /, la primera palabra indicara la  palabra la entidad a la que corresponde y la segunda palabra la acción que realiza. Ejemplo: campos/listar,flujo/crear.
 
 ### Definición de Estructura
 La estructura esta definida por controladores principales donde están los métodos correspondientes según sea requerido por el modelo, estos controladores a su vez tienen un archivo de rutas. Los controladores se definen como : 
@@ -28,10 +28,15 @@ http://localhost:3000/appolo/
 ## Lista de Servicios
 
 http://localhost:3000/appolo/flujo (GET : información de categorías y flujo paso)
-http://localhost:3000/appolo/crear/flujo (POST: información de acuerdo a la trama)
-http://localhost:3000/appolo/listar/flujo (GET: listado de flujos creados)
-http://localhost:3000/appolo/crear/categoria/flujo (POST : crea una nueva categoría)
-http://localhost:3000/appolo/listar/categoria/flujo (GET: listado de las categorías de flujo creadas)
+http://localhost:3000/appolo/flujo/ (POST: información de acuerdo a la trama)
+http://localhost:3000/appolo/flujo/listar (GET: listado de flujos creados)
+http://localhost:3000/appolo/categoria/flujo/crear (POST : crea una nueva categoría)
+http://localhost:3000/appolo/categoria/flujo/listar (GET: listado de las categorías de flujo creadas)
+http://localhost:3000/appolo/flujo/paso (GET: listado de flujos y pasos creados activo)
+http://localhost:3000/appolo/flujo/paso/crear (POST : crea una nueva flujo paso)
+http://localhost:3000/appolo/flujo/paso/listar (GET: listado de flujo paso)
+
+
 
 
 ### Proceso
