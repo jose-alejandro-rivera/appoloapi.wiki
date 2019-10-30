@@ -45,18 +45,18 @@ http://localhost:3000/appolo/categoria/flujo/crear (POST : crea una nueva catego
 http://localhost:3000/appolo/categoria/flujo/listar (GET: listado de las categorías de flujo creadas)
 http://localhost:3000/appolo/flujo/paso (GET: listado de flujos y pasos creados activo)
 http://localhost:3000/appolo/flujo/paso/crear (POST : crea una nueva flujo paso)
-
-http://localhost:3000/appolo/flujo/paso/listar 
-   (GET: listado de flujo paso, debe incluir el flujo y pasos asociados)
-
+http://localhost:3000/appolo/flujo/paso/listar (GET: listado de flujo paso, debe incluir el flujo y pasos asociados)
 http://localhost:3000/appolo/paso (GET: listado de cuestionarios y procesos creados activo)
 http://localhost:3000/appolo/paso/crear (POST : crea un nuevo paso)
-
-
-http://localhost:3000/appolo/paso/listar 
-   (GET: listado de pasos, debe incluir información de cuestionario y proceso asociado)
-
-
+http://localhost:3000/appolo/paso/listar (GET: listado de pasos, debe incluir proceso asociado y información de cuestionario , el cuestionario a su vez trae los pasos que tiene asociados)
+http://localhost:3000/appolo/cuestionario/crear(POST : crea un nuevo cuestionario)
+http://localhost:3000/appolo/cuestionario/listar (GET: listado de cuestionario)
+http://localhost:3000/appolo/campo/crear(POST : crea un nuevo campo)
+http://localhost:3000/appolo/campo/listar (GET: listado de campos)
+http://localhost:3000/appolo/campo/lista/crear(POST : crea un nuevo campo lista)
+http://localhost:3000/appolo/campo/lista/listar (GET: listado de capos de lista)
+http://localhost:3000/appolo/proceso/crear(POST : crea un nuevo proceso)
+http://localhost:3000/appolo/proceso/listar (GET: listado de proceso)
 
 ### Proceso
 
