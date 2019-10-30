@@ -23,6 +23,19 @@ Se tiene  aclara que en el controlador de utilitarios se desarrollan los servici
 Dependiendo del abiente en el que se corra el servicio:
 http://localhost:3000/appolo/
 
+##Lista de Servicios
+
+EX: 
+Creación de un Flujo 
+
+Servicio que liste los flujo pasos y las categorías de flujo.
+Servicio de Creación de un flujo
+
+Creación de un paso
+
+Servicio que liste lo cuestionarios y procesos.
+Servicio de registro de un paso.
+
 ### Proceso
 
 Tipo Servicios: GET
