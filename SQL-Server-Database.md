@@ -1,7 +1,1 @@
-Modelo Implementado 
-
-´´´sql
-USE [master]
-GO
-
-´´´
+Modelo
