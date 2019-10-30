@@ -27,7 +27,7 @@ http://localhost:3000/appolo/
 
 ## Lista de Servicios
 
-http://localhost:3000/appolo/flujo (GET : información de categorías y flujo paso)
+http://localhost:3000/appolo/flujo (GET : información de categorías y paso)
 http://localhost:3000/appolo/flujo/crear (POST: información de acuerdo a la trama del flujo)
 http://localhost:3000/appolo/flujo/listar (GET: listado de flujos creados, debe incluir la categoría y el flujo paso asociado)
 http://localhost:3000/appolo/categoria/flujo/crear (POST : crea una nueva categoría)
