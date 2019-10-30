@@ -81,6 +81,25 @@ Response:
 ```
 
 
+metodo: POST
+Endpoint: http://localhost:3000/appolo/flujo/crear 
+Request:
+```json
+      {
+         "NomFlujo":"Instalacion de Internet",
+         "CodCategoriaFlujo":1,
+         "CodPaso_Inicial":1,
+         "Descripcion":"proceso realizado en casa",
+         "Orden":1,
+         "Activo":true,
+         "Fecha":"2019-10-30T16:07:00",
+         "Usuario":"soporte"
+      }
+```
+Response:
+```json
+```
+
 ### Proceso
 
 Tipo Servicios: GET
