@@ -67,7 +67,9 @@ EndPoint : /listaProcesos
 Response : 
 ```json
 { 
-   "Procesos":[ 
+   "status":200,
+   "data":[ 
+       "Procesos":[ 
       { 
          "Id_Proceso":1,
          "NomProceso":"revision de tipo de cable",
@@ -79,6 +81,7 @@ Response :
          "Fecha":"2019-10-29T17:07:00",
          "Usuario":"login"
       }
+   ]
    ]
 }
 ```
