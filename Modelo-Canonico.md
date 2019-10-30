@@ -17,3 +17,27 @@ La estructura esta definida por controladores principales donde estan los metodo
 * Cuestionario
 
 Se tiene  aclara que en el controlador de utilitarios se desarrollan los servicios que pueden ser utilizados por otros, como : obtenerPorId, busquedaPorAtributo, ListaActivos.
+
+
+# Servicios REST API
+Dependiendo del abiente en el que se corra el servicio:
+http://localhost:3000/appolo/
+
+### Proceso
+
+Tipo Servicios: GET
+EndPoint : /listaProcesos
+Response : 
+```json
+
+```
+
+
+
+
+
+
+
+
+
+
