@@ -47,6 +47,37 @@ http://localhost:3000/appolo/campo/lista/listar (GET: listado de capos de lista)
 http://localhost:3000/appolo/proceso/crear(POST : crea un nuevo proceso)
 http://localhost:3000/appolo/proceso/listar (GET: listado de proceso)
 
+### Flujo
+```json
+{ 
+   "status":200,
+   "data":{ 
+      "categorias":[ 
+         { 
+            "Id_CategoriaFlujo":1,
+            "NomCategoriaFlujo":"Instalacion",
+            "Activo":true,
+            "Fecha":"2019-10-30T10:04:00.000Z",
+            "Usuario":"soporte"
+         }
+      ],
+      "pasos":[ 
+         { 
+            "Id_Paso":1,
+            "NomPaso":"Paso uno",
+            "Descripcion":"primer paso en el flujo",
+            "Activo":true,
+            "CodCuestionario":1,
+            "CodProceso":1,
+            "Fecha":"2019-10-30T14:19:00.000Z",
+            "Usuario":"login"
+         }
+      ]
+   }
+}
+```
+
+
 ### Proceso
 
 Tipo Servicios: GET
