@@ -48,6 +48,9 @@ http://localhost:3000/appolo/proceso/crear(POST : crea un nuevo proceso)
 http://localhost:3000/appolo/proceso/listar (GET: listado de proceso)
 
 ### Flujo
+metodo: GET
+Endpoint: http://localhost:3000/appolo/flujo 
+Response:
 ```json
 { 
    "status":200,
