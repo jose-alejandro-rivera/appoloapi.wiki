@@ -114,7 +114,38 @@ Response:
     "msg": "Error"
 }
 ```
-
+metodo: GET
+Endpoint: http://localhost:3000/appolo/flujo/lista
+Response:
+```json
+[  
+{ 
+   "NomFlujo":"Instalacion de Internet",
+   "CategoriaFlujo":{ 
+      "Id_CategoriaFlujo":1,
+      "NomCategoriaFlujo":"Instalacion",
+      "Activo":true,
+      "Fecha":"2019-10-30T10:04:00.000Z",
+      "Usuario":"soporte"
+   },
+   "Paso_Inicial":{ 
+      "Id_Paso":1,
+      "NomPaso":"Paso uno",
+      "Descripcion":"primer paso en el flujo",
+      "Activo":true,
+      "CodCuestionario":1,
+      "CodProceso":1,
+      "Fecha":"2019-10-30T14:19:00.000Z",
+      "Usuario":"login"
+   },
+   "Descripcion":"proceso realizado en casa",
+   "Orden":1,
+   "Activo":true,
+   "Fecha":"2019-10-30T16:07:00",
+   "Usuario":"soporte"
+}
+]
+```
 ### Proceso
 
 Tipo Servicios: GET
