@@ -98,6 +98,21 @@ Request:
 ```
 Response:
 ```json
+
+{
+    "status": 200,
+    "msg": "registro creado exitosamente"
+}
+
+{
+    "status": 201,
+    "msg": "Error al realizar la consulta"
+}
+
+{
+    "status": 500,
+    "msg": "Error"
+}
 ```
 
 ### Proceso
