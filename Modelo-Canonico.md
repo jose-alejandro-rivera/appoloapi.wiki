@@ -63,7 +63,22 @@ Response:
 ]
 ```
 
-
+metodo: GET
+Endpoint: http://localhost:3000/api/flujos/por/categorias/1
+Response:
+```json
+{
+        "Id_Flujo": 1,
+        "NomFlujo": "Intalacion de Internet",
+        "CodCategoriaFlujo": 1,
+        "CodPaso_Inicial": 1,
+        "Descripcion": "clientes nuevos con 50 canales",
+        "Orden": 1,
+        "Activo": true,
+        "Fecha": "2019-10-31T09:54:00.000Z",
+        "Usuario": "soporte"
+    }
+```
 
 metodo: GET
 Endpoint: http://localhost:3000/api/flujo/list/1
