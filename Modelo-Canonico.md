@@ -49,6 +49,35 @@ http://localhost:3000/appolo/proceso/listar (GET: listado de proceso)
 
 ### Flujo
 metodo: GET
+Endpoint: http://localhost:3000/api/flujo/categorias
+Response:
+```json
+[
+    {
+        "Id_CategoriaFlujo": 1,
+        "NomCategoriaFlujo": "Instalacion de servicion fija",
+        "Activo": true,
+        "Fecha": "2019-10-31T09:34:00.000Z",
+        "Usuario": "soporte"
+    }
+]
+```
+
+
+
+metodo: GET
+Endpoint: http://localhost:3000/api/flujo/list/1
+Response:
+```json
+```
+
+
+
+
+
+
+### Por definir
+metodo: GET
 Endpoint: http://localhost:3000/appolo/flujo 
 Response:
 ```json
